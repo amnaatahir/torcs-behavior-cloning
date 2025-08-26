@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Trained model binaries
+*.pkl
+racing_net.pkl
+model.pkl
+
+# Runtime telemetry logs and recordings
+telemetry/*.csv
+*.jsonl
+torcs_data_*.jsonl
+
+# Generated runtime state (root-level files written by the client at runtime;
+# the versions under config/ are intentionally tracked)
+/gear_command.txt
+/track.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
